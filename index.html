@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#07111f">
+    <title>Houston 3D Maps | Project Hub</title>
+    <meta name="description" content="An open 3D mapping initiative for Houston building, vendor, and community locations.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="nav">
+      <a class="brand" href="#" aria-label="Houston 3D Maps home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Houston 3D Maps</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#vision">Vision</a>
+        <a href="#prototype">Prototype</a>
+        <a href="#roadmap">Roadmap</a>
+        <a class="nav-button" href="https://github.com/SUPRANODE00/houston-3d-maps">GitHub</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="vision">
+        <div class="hero-copy">
+          <p class="eyebrow">HOUSTON / COMMUNITY INFRASTRUCTURE</p>
+          <h1>Building a spatial layer for <em>Houston's future.</em></h1>
+          <p class="lede">Explore augmentable building locations, vendor zones, reserved areas, and responsive infrastructure through an open 3D mapping experience.</p>
+          <div class="actions">
+            <a class="button primary" href="#prototype">Explore the prototype</a>
+            <a class="button secondary" href="https://github.com/SUPRANODE00/houston-3d-maps/issues/new">Sponsor or contribute</a>
+          </div>
+        </div>
+
+        <div class="map-shell" id="prototype" aria-label="Interactive Houston map prototype">
+          <div class="map-toolbar">
+            <span class="status-dot"></span>
+            <span>Prototype live</span>
+            <button id="resetView" type="button">Reset view</button>
+          </div>
+          <div class="map-stage" id="mapStage">
+            <div class="grid"></div>
+            <div class="district downtown" data-label="Downtown"></div>
+            <div class="district midtown" data-label="Midtown"></div>
+            <div class="district heights" data-label="Heights"></div>
+            <button class="location building active" style="--x:47%;--y:44%;--h:82px" data-type="Building" data-name="Downtown Hub" data-detail="Augmentable public-use location">
+              <span></span>
+            </button>
+            <button class="location transmitter" style="--x:68%;--y:37%" data-type="Transmitter" data-name="Reactive Node 04" data-detail="Responsive signal and event marker">
+              <span></span>
+            </button>
+            <button class="location vendor" style="--x:32%;--y:64%" data-type="Vendor" data-name="Midtown Vendor Zone" data-detail="Reserve-ready community location">
+              <span></span>
+            </button>
+            <button class="location barrier" style="--x:58%;--y:70%" data-type="Barrier" data-name="Receptive Barrier" data-detail="Protected infrastructure boundary">
+              <span></span>
+            </button>
+          </div>
+          <aside class="location-card" id="locationCard">
+            <p id="locationType">Building</p>
+            <h2 id="locationName">Downtown Hub</h2>
+            <span id="locationDetail">Augmentable public-use location</span>
+            <button id="reserveLocation" type="button">Reserve location</button>
+          </aside>
+        </div>
+      </section>
+
+      <section class="metrics" aria-label="Project metrics">
+        <article><strong>4</strong><span>Location systems</span></article>
+        <article><strong>1</strong><span>Open prototype</span></article>
+        <article><strong>360°</strong><span>Spatial vision</span></article>
+        <article><strong>∞</strong><span>Community uses</span></article>
+      </section>
+
+      <section class="roadmap" id="roadmap">
+        <p class="eyebrow">ADVANCING PROJECT UPDATES</p>
+        <div class="section-heading">
+          <h2>From concept to a connected city layer.</h2>
+          <span>Current phase: Prototype</span>
+        </div>
+        <div class="timeline">
+          <article class="done"><span>01</span><h3>Discovery</h3><p>Define map locations, access models, and priority use cases.</p></article>
+          <article class="current"><span>02</span><h3>Prototype</h3><p>Validate navigation, reservation, and visual data patterns.</p></article>
+          <article><span>03</span><h3>Geospatial data</h3><p>Integrate real 3D building, vendor, and infrastructure datasets.</p></article>
+          <article><span>04</span><h3>Community launch</h3><p>Open sponsor-supported pilots across Houston neighborhoods.</p></article>
+        </div>
+      </section>
+
+      <section class="partners">
+        <div>
+          <p class="eyebrow">BUILD WITH US</p>
+          <h2>For sponsors and developers</h2>
+        </div>
+        <p>Contribute geospatial data, 3D tooling, accessibility expertise, or sponsor a neighborhood pilot.</p>
+        <a class="button primary" href="https://github.com/SUPRANODE00/houston-3d-maps/issues">View open proposals</a>
+      </section>
+    </main>
+
+    <footer>
+      <span>Houston 3D Maps</span>
+      <a href="https://github.com/SUPRANODE00/houston-3d-maps">GitHub repository</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
