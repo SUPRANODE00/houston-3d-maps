@@ -2,7 +2,8 @@
 
 An open project hub for an augmentable 3D map of Houston, designed to help
 developers, sponsors, vendors, and city partners explore building locations,
-reserved zones, reactive transmitters, and receptive barriers.
+reserved zones, reactive transmitters, and receptive barriers. The repository
+also includes a clearly separated experimental Sims 4 mod companion project.
 
 ## Project status
 
@@ -37,3 +38,12 @@ property or infrastructure.
 The repository includes a workflow to publish this static site from `main`.
 In repository **Settings → Pages**, select **GitHub Actions** as the build and
 deployment source. Subsequent pushes to `main` deploy automatically.
+
+## Experimental Sims 4 companion
+
+The independent Blacklight Poster mod prototype, tuning template, ReShade
+examples, and exception watcher are in [`sims4-blacklight/`](sims4-blacklight/).
+This is unrelated to the Houston map and uses no real-world map or location
+data. See its README for compatibility caveats, tuning setup, and safe build
+instructions; the package builder does not install into a game directory unless
+explicitly asked.

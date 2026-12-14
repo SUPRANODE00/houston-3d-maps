@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  TEMPLATE ONLY: Replace the instance IDs and localized string key with values
+  created and verified in Sims 4 Studio. This is not a ready-to-import tuning.
+-->
+<I c="ImmediateSuperInteraction" i="interaction" m="interactions.base.immediate_interaction" n="CreatorName:si_BlacklightPoster_ToggleGlow" s="1122334455667788990">
+  <V n="_saveable" t="disabled" />
+  <T n="display_name">0xA1B2C3D4</T>
+  <U n="display_name_text_tokens">
+    <L n="tokens">
+      <V t="participant_type" />
+    </L>
+  </U>
+  <L n="basic_extras">
+    <V t="state_change">
+      <U n="state_change">
+        <V n="new_value" t="single_value">
+          <U n="single_value">
+            <T n="new_value">15267</T>
+          </U>
+        </V>
+      </U>
+    </V>
+  </L>
+  <T n="pie_menu_priority">5</T>
+</I>
