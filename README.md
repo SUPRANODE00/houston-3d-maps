@@ -6,9 +6,14 @@ reserved zones, reactive transmitters, and receptive barriers.
 
 ## Project status
 
-The initial public prototype presents the project vision, planned milestones,
-and ways to contribute. Future releases will replace the concept map with
-geospatial 3D data and interactive location tooling.
+The map is a visual prototype only. Its markers and neighborhood shapes are
+illustrative placeholders, not verified sites, reservations, property data, or
+infrastructure locations. No transmitter, barrier, ownership, availability, or
+vendor data is connected.
+
+The prototype supports category filtering and location proposal links. Before
+adding real geospatial data, the project needs documented sources, licensing,
+verification and update ownership, and privacy and safety review.
 
 ## Local preview
 
@@ -24,4 +29,11 @@ Then visit `http://localhost:8080`.
 
 Sponsor and developer inquiries are welcome through GitHub Issues. Please
 include the location area, intended use, and relevant Houston-area data source
-in proposals.
+in proposals. A proposal does not reserve or authorize access to a real
+property or infrastructure.
+
+## GitHub Pages
+
+The repository includes a workflow to publish this static site from `main`.
+In repository **Settings → Pages**, select **GitHub Actions** as the build and
+deployment source. Subsequent pushes to `main` deploy automatically.

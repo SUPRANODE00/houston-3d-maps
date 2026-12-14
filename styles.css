@@ -58,7 +58,10 @@ nav a { font-size: 14px; }
 .map-shell { position: relative; height: 470px; border: 1px solid var(--line); background: #0d1b29; overflow: hidden; box-shadow: 0 30px 70px rgba(0,0,0,.28); }
 .map-toolbar { height: 44px; display: flex; align-items: center; gap: 8px; padding: 0 14px; border-bottom: 1px solid var(--line); color: #bdc7d1; font-size: 12px; }
 .status-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 12px var(--cyan); }
+.map-filter { display: flex; align-items: center; gap: 6px; margin-left: auto; }
+.map-filter select { max-width: 130px; border: 1px solid var(--line); border-radius: 3px; padding: 5px 7px; color: var(--cream); background: var(--navy); font-size: 11px; }
 .map-toolbar button { margin-left: auto; border: 0; background: transparent; color: #bdc7d1; cursor: pointer; }
+.map-filter + button { margin-left: 4px; }
 .map-stage { position: absolute; inset: 44px 0 0; perspective: 900px; overflow: hidden; transition: transform .25s ease; }
 .grid { position: absolute; width: 130%; height: 130%; left: -15%; top: 8%; transform: rotateX(55deg) rotateZ(-26deg); background-image: linear-gradient(rgba(105,210,200,.10) 1px, transparent 1px), linear-gradient(90deg, rgba(105,210,200,.10) 1px, transparent 1px); background-size: 34px 34px; border: 1px solid rgba(105,210,200,.12); }
 .district { position: absolute; border: 1px solid rgba(105,210,200,.18); background: rgba(105,210,200,.04); transform: rotate(-12deg) skewX(-8deg); }
@@ -67,6 +70,7 @@ nav a { font-size: 14px; }
 .midtown { width: 220px; height: 110px; left: 20%; top: 60%; }
 .heights { width: 200px; height: 140px; left: 52%; top: 11%; }
 .location { position: absolute; left: var(--x); top: var(--y); border: 0; background: transparent; cursor: pointer; z-index: 3; }
+.location[hidden] { display: none; }
 .location span { display: block; width: 18px; height: 18px; border: 4px solid #fff; border-radius: 50%; box-shadow: 0 0 0 7px rgba(255,107,53,.2), 0 0 24px currentColor; background: var(--orange); }
 .location.building span { width: 24px; height: var(--h); border: 0; border-radius: 2px 2px 0 0; background: linear-gradient(135deg, #66bdb4, #27645f); box-shadow: 12px 8px 20px rgba(0,0,0,.35); transform: translate(-50%, -70%) rotateX(-12deg); }
 .location.transmitter span { background: var(--cyan); box-shadow: 0 0 0 8px rgba(105,210,200,.15), 0 0 30px var(--cyan); }
@@ -85,6 +89,10 @@ nav a { font-size: 14px; }
 .metrics span { color: #56616a; font-size: 13px; }
 
 .roadmap { padding: 76px clamp(24px, 6vw, 88px); background: #fbfaf5; }
+.updates { display: grid; grid-template-columns: 1fr 1.2fr auto; align-items: center; gap: 40px; padding: 54px clamp(24px, 6vw, 88px); border-bottom: 1px solid #d8d3c7; }
+.updates h2 { margin: 10px 0 0; font-size: clamp(28px, 3vw, 38px); letter-spacing: -.04em; }
+.updates > p { color: #56616a; line-height: 1.65; font-size: 14px; }
+.updates > a { color: #b9481e; font-weight: 800; font-size: 14px; white-space: nowrap; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; border-bottom: 1px solid #d8d3c7; padding-bottom: 24px; }
 .section-heading h2 { max-width: 620px; margin: 12px 0 0; font-size: clamp(34px, 4vw, 54px); letter-spacing: -.04em; }
 .section-heading span { color: #68737b; font-size: 13px; }
@@ -102,6 +110,8 @@ nav a { font-size: 14px; }
 .partners h2 { margin: 10px 0 0; font-size: clamp(32px, 4vw, 48px); letter-spacing: -.04em; }
 .partners .eyebrow { color: #254d49; }
 .partners p { line-height: 1.6; }
+.partner-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.button.dark { background: var(--ink); color: var(--cream); }
 footer { height: 82px; padding: 0 clamp(24px, 6vw, 88px); display: flex; justify-content: space-between; align-items: center; background: var(--ink); color: #bdc7d1; font-size: 13px; }
 footer span { color: #fff; font-weight: 800; }
 
@@ -114,12 +124,17 @@ footer span { color: #fff; font-weight: 800; }
   .timeline { grid-template-columns: repeat(2, 1fr); }
   .timeline article:nth-child(2) { border-right: 0; }
   .partners { grid-template-columns: 1fr; gap: 20px; }
+  .updates { grid-template-columns: 1fr; gap: 12px; }
 }
 @media (max-width: 640px) {
   nav a:not(.nav-button) { display: none; }
   .hero { padding-top: 52px; }
   .hero h1 { font-size: 48px; }
   .map-shell { height: 420px; }
+  .map-toolbar { gap: 5px; padding: 0 8px; font-size: 10px; }
+  .map-filter { gap: 3px; }
+  .map-filter select { max-width: 105px; padding: 4px; font-size: 10px; }
+  .map-toolbar button { font-size: 10px; }
   .location-card { width: 190px; }
   .metrics { grid-template-columns: 1fr 1fr; }
   .timeline { grid-template-columns: 1fr; }

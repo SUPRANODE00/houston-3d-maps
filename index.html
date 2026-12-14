@@ -27,7 +27,7 @@
         <div class="hero-copy">
           <p class="eyebrow">HOUSTON / COMMUNITY INFRASTRUCTURE</p>
           <h1>Building a spatial layer for <em>Houston's future.</em></h1>
-          <p class="lede">Explore augmentable building locations, vendor zones, reserved areas, and responsive infrastructure through an open 3D mapping experience.</p>
+          <p class="lede">Explore a concept for augmentable building locations, vendor zones, reserved areas, and responsive infrastructure through an open 3D mapping experience.</p>
           <div class="actions">
             <a class="button primary" href="#prototype">Explore the prototype</a>
             <a class="button secondary" href="https://github.com/SUPRANODE00/houston-3d-maps/issues/new">Sponsor or contribute</a>
@@ -37,7 +37,16 @@
         <div class="map-shell" id="prototype" aria-label="Interactive Houston map prototype">
           <div class="map-toolbar">
             <span class="status-dot"></span>
-            <span>Prototype live</span>
+            <span>Illustrative demo · not real locations</span>
+            <label class="map-filter">Show
+              <select id="locationFilter" aria-label="Filter map locations">
+                <option value="all">All locations</option>
+                <option value="Building">Buildings</option>
+                <option value="Vendor">Vendor zones</option>
+                <option value="Transmitter">Transmitters</option>
+                <option value="Barrier">Barriers</option>
+              </select>
+            </label>
             <button id="resetView" type="button">Reset view</button>
           </div>
           <div class="map-stage" id="mapStage">
@@ -62,29 +71,38 @@
             <p id="locationType">Building</p>
             <h2 id="locationName">Downtown Hub</h2>
             <span id="locationDetail">Augmentable public-use location</span>
-            <button id="reserveLocation" type="button">Reserve location</button>
+            <button id="reserveLocation" type="button">Propose this location</button>
           </aside>
         </div>
       </section>
 
-      <section class="metrics" aria-label="Project metrics">
-        <article><strong>4</strong><span>Location systems</span></article>
-        <article><strong>1</strong><span>Open prototype</span></article>
-        <article><strong>360°</strong><span>Spatial vision</span></article>
-        <article><strong>∞</strong><span>Community uses</span></article>
+      <section class="metrics" aria-label="Prototype scope">
+        <article><strong>4</strong><span>Concept location types</span></article>
+        <article><strong>0</strong><span>Verified real-world sites</span></article>
+        <article><strong>01</strong><span>Interactive prototype</span></article>
+        <article><strong>Open</strong><span>Community proposals</span></article>
+      </section>
+
+      <section class="updates" id="updates">
+        <div>
+          <p class="eyebrow">PROJECT UPDATE · PROTOTYPE</p>
+          <h2>Making the concept reviewable.</h2>
+        </div>
+        <p>The map now supports category filtering and location details. All markers are illustrative placeholders; real sites, availability, ownership, and transmitter or barrier data have not been verified or published.</p>
+        <a href="https://github.com/SUPRANODE00/houston-3d-maps/commits/main">Follow development →</a>
       </section>
 
       <section class="roadmap" id="roadmap">
         <p class="eyebrow">ADVANCING PROJECT UPDATES</p>
         <div class="section-heading">
           <h2>From concept to a connected city layer.</h2>
-          <span>Current phase: Prototype</span>
+          <span>Current phase: Prototype · real data not connected</span>
         </div>
         <div class="timeline">
-          <article class="done"><span>01</span><h3>Discovery</h3><p>Define map locations, access models, and priority use cases.</p></article>
-          <article class="current"><span>02</span><h3>Prototype</h3><p>Validate navigation, reservation, and visual data patterns.</p></article>
-          <article><span>03</span><h3>Geospatial data</h3><p>Integrate real 3D building, vendor, and infrastructure datasets.</p></article>
-          <article><span>04</span><h3>Community launch</h3><p>Open sponsor-supported pilots across Houston neighborhoods.</p></article>
+          <article class="done"><span>01</span><h3>Project framing</h3><p>Set the initial use cases and distinguish the concept map from verified data.</p></article>
+          <article class="current"><span>02</span><h3>Prototype</h3><p>Review location categories, details, and structured community requests.</p></article>
+          <article><span>03</span><h3>Data governance</h3><p>Agree on sourcing, licensing, privacy, safety, and verification before importing sites.</p></article>
+          <article><span>04</span><h3>Houston pilot</h3><p>Publish a bounded, reviewed dataset with local partners and clear update ownership.</p></article>
         </div>
       </section>
 
@@ -93,8 +111,11 @@
           <p class="eyebrow">BUILD WITH US</p>
           <h2>For sponsors and developers</h2>
         </div>
-        <p>Contribute geospatial data, 3D tooling, accessibility expertise, or sponsor a neighborhood pilot.</p>
-        <a class="button primary" href="https://github.com/SUPRANODE00/houston-3d-maps/issues">View open proposals</a>
+        <p>Share a dataset, help shape a responsible pilot, or discuss sponsorship. Requests are proposals only; this prototype does not reserve real properties or infrastructure.</p>
+        <div class="partner-actions">
+          <a class="button primary" href="https://github.com/SUPRANODE00/houston-3d-maps/issues/new?template=sponsor-proposal.yml">Discuss sponsorship</a>
+          <a class="button dark" href="https://github.com/SUPRANODE00/houston-3d-maps/issues/new?template=location-proposal.yml">Propose a location</a>
+        </div>
       </section>
     </main>
 

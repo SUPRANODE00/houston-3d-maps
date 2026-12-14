@@ -1,0 +1,39 @@
+name: Sponsor or partnership inquiry
+description: Start a conversation about sponsoring or partnering on a pilot.
+title: "Sponsor inquiry: "
+labels: ["sponsor-inquiry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share only information suitable for a public issue. Please do not include confidential business or personal information.
+  - type: input
+    id: organization
+    attributes:
+      label: Organization or team
+    validations:
+      required: true
+  - type: dropdown
+    id: interest
+    attributes:
+      label: Area of interest
+      options:
+        - Sponsor a neighborhood pilot
+        - Provide geospatial data
+        - Contribute development expertise
+        - Accessibility or community engagement
+        - Other partnership
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to explore?
+      description: Describe the proposed contribution, location area, and expected public benefit.
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Public contact or organization website
+      description: Use a public contact method; do not post personal phone numbers or private details.
